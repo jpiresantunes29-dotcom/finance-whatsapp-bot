@@ -1,0 +1,13 @@
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+finance.db
+.env
+*.log
+.pytest_cache/
+.claude/
+finance-whatsapp-bot/
